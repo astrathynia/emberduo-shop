@@ -2268,20 +2268,6 @@
     7000
   ],
   [
-    "Eerie Fire Wyvern",
-    "SCORCHED EARTH",
-    "EERIE DINOS",
-    403,
-    100,
-    49,
-    49,
-    41,
-    44,
-    119,
-    0,
-    10000
-  ],
-  [
     "Eerie Giganotosaurus",
     "SCORCHED EARTH",
     "EERIE DINOS",
@@ -2294,34 +2280,6 @@
     90,
     0,
     20000
-  ],
-  [
-    "Eerie Ice Wyvern",
-    "SCORCHED EARTH",
-    "EERIE DINOS",
-    396,
-    96,
-    47,
-    55,
-    48,
-    52,
-    97,
-    0,
-    10000
-  ],
-  [
-    "Eerie Lightning Wyvern",
-    "SCORCHED EARTH",
-    "EERIE DINOS",
-    416,
-    80,
-    63,
-    54,
-    54,
-    66,
-    98,
-    0,
-    10000
   ],
   [
     "Eerie Ossidon",
@@ -2338,9 +2296,65 @@
     7000
   ],
   [
-    "Eerie Phoenix",
+    "Eerie Pyromane",
     "SCORCHED EARTH",
     "EERIE DINOS",
+    329,
+    87,
+    45,
+    32,
+    40,
+    36,
+    88,
+    0,
+    7000
+  ],
+  [
+    "Eerie Fire Wyvern",
+    "SCORCHED EARTH",
+    "EERIE FLYERS",
+    403,
+    100,
+    49,
+    49,
+    41,
+    44,
+    119,
+    0,
+    10000
+  ],
+  [
+    "Eerie Ice Wyvern",
+    "SCORCHED EARTH",
+    "EERIE FLYERS",
+    396,
+    96,
+    47,
+    55,
+    48,
+    52,
+    97,
+    0,
+    10000
+  ],
+  [
+    "Eerie Lightning Wyvern",
+    "SCORCHED EARTH",
+    "EERIE FLYERS",
+    416,
+    80,
+    63,
+    54,
+    54,
+    66,
+    98,
+    0,
+    10000
+  ],
+  [
+    "Eerie Phoenix",
+    "SCORCHED EARTH",
+    "EERIE FLYERS",
     310,
     75,
     41,
@@ -2354,7 +2368,7 @@
   [
     "Eerie Poison Wyvern",
     "SCORCHED EARTH",
-    "EERIE DINOS",
+    "EERIE FLYERS",
     418,
     100,
     51,
@@ -2364,20 +2378,6 @@
     109,
     0,
     10000
-  ],
-  [
-    "Eerie Pyromane",
-    "SCORCHED EARTH",
-    "EERIE DINOS",
-    329,
-    87,
-    45,
-    32,
-    40,
-    36,
-    88,
-    0,
-    7000
   ],
   [
     "Gargantar",
